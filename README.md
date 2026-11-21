@@ -1,6 +1,6 @@
 # Hi there, I'm Mahmudul Hasan! 👋
 
-Welcome to my GitHub profile! I'm a passionate Software Quality Assurance Engineer with a strong interest in building scalable, efficient test automation frameworks. I enjoy working on challenging problems and continuously learning new technologies to improve my skills.
+Welcome to my GitHub profile! I'm a passionate Software Quality Assurance Engineer with 12+ years of experience and a strong interest in building scalable, efficient test automation frameworks. I enjoy working on challenging problems and continuously learning new technologies to improve my skills.
 
 ## 🔧 Technologies & Tools
 
